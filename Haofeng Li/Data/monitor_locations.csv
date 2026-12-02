@@ -1,0 +1,29 @@
+_id,site_name,description,air_now_mnemonic,address,latitude,longitude,enabled
+328210,Fulton St. Fridge,Sample Fridge at 836 Fulton St. Room 117,,"836 Fulton Street Pittsburgh, PA 15233",,,t
+328211,Disposed,"Reserved for equipment no longer in posession - lost, returned, scrapped, etc.",,,,,t
+328212,Away,"Reserved for equipment out for certification, repairs, on loan, etc.",,,,,t
+328213,Harrison Township,Harrison Township Ozone and NO/NOx Site,HT1,"Highlands Senior High School - 1500 Pacific Avenue Natrona Heights, PA 15065",40.617488,-79.727664,t
+328214,South Fayette,South Fayette Ozone Site,SF1,"South Fayette Elementary School - 3640 Old Oakdale Road McDonald, PA 15057",40.375647,-80.169931,t
+328215,Lawrenceville,"Lawrenceville Ozone, and Met Site",LV1,"Allegheny County Health Department - 301 39th Street, Building 7 Pittsburgh, PA 15201",40.465433,-79.960742,t
+328216,Liberty,Liberty Borough South Allegheny High School Site,,"South Allegheny High School - 2743 Washington Blvd McKeesport, PA 15133",40.323761,-79.868151,t
+328217,West Allegheny,West Allegheny H2S Site,,,40.444747,-80.267303,f
+328218,Avalon,Avalon PM-2.5 Site,,"520 Orchard Street Pittsburgh, PA 15202",40.50084,-80.066488,t
+328219,Lawrenceville 2,LV2 NCORE site,,"Allegheny County Health Department - 01 39th Street, Building 7 Pittsburgh, PA 15201",40.465433,-79.960742,t
+328220,Monroeville,PM-10 BAM Site,,,40.450117,-79.770961,f
+328221,North Braddock,PM-10 BAM Site,NB,"North Braddock Borough Building - 600 Anderson Street Braddock, PA 15104",40.402267,-79.860942,t
+328222,Clairton,Clairton PM-2.5 Site,,"Clairton Educational Center - 501 Waddel Street Clairton, PA 15025",40.294381,-79.885303,t
+328223,Pittsburgh 8_Manchester,,,"Manchester Elementary School - 1612 Manhattan Street Pittsburgh, PA 15233",40.456383,-80.026417,f
+328224,Lincoln,Lincoln Borough PM-10 & PM-2.5,,"Bellbridge Road Elizabeth, PA 15037",40.308278,-79.869103,f
+328225,Parkway East,Near Road CO and NO2 Monitor,,"Hosanna House Event Center - 400 Sherwood Road Pittsburgh, PA 15221",40.437431,-79.863572,t
+328226,Natrona Lead,,,"79 North Canal Street Natrona,  ",40.618917,-79.719397,f
+328227,Bridgeville,Lead,,"1311 Union Street Bridgeville,  ",40.362992,-80.102131,f
+328228,Liberty 2,Liberty Borough South Allegheny High School Site,LB1,"South Allegheny High School - 2743 Washington Blvd McKeesport, PA 15133",40.323761,-79.868151,t
+328229,Glassport High Street,Glassport High Street PM-10,,"Water Tower on High Street Glassport, PA 15045",40.326019,-79.881747,t
+328230,Flag Plaza,Downtown PM-10 and CO,,"Boy Scouts of America Building - 1275 Bedford Avenue Pittsburgh, PA 15219",40.443417,-79.990353,f
+328231,Court House,Downtown CO Site,,,40.438369,-79.9968,f
+328232,Opal Court,,,,,,f
+328233,West Mifflin,SO2 Monitor,,"New Emerson Elementary School - 1922 Pennsylvania Avenue West Mifflin, PA 15122",40.3629,-79.86506,f
+328234,Pittsburgh,Lawrenceville PM-2.5 Site & TEST 8872 Logger,LV1,"Allegheny County Health Department - 301 39th Street, Building 7 Pittsburgh, PA 15201",40.465433,-79.960742,t
+328235,USS Clairton Sodar Site,Sodar Rass Site,,,,,f
+328236,836 Fulton Street Office,Allegheny County Health Department Air Quality Program Office,,"836 Fulton Street Pittsburgh, PA 15233",,,t
+328237,Liberty Trailer,Trailer on site of South Allegheny HS (Liberty Borough),,"South Allegheny High School - 2743 Washington Blvd McKeesport, PA 15133",40.324736,-79.866448,t
